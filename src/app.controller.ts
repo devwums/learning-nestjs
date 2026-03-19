@@ -9,4 +9,9 @@ export class AppController {
   getHello(): string {
     return this.appService.getHello();
   }
+
+  @Get()
+  getHealth(): {status: number, message: string} {
+    return this.appService.getHealth()
+  }
 }
